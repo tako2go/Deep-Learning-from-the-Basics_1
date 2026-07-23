@@ -168,7 +168,6 @@ def softmax(a):
 
 
 # 3.6.3 バッチ処理
-
 from tensorflow.keras.datasets import mnist
 import pickle
 from pathlib import Path
